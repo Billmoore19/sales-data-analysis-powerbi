@@ -2,7 +2,7 @@
 
 An interactive Power BI report analysing a year of sales across product categories, sales channels, promotions and Nigeria's geopolitical zones.
 
-![Sales Data Analysis dashboard](Sales_Data_Analysis_dashboard.png)
+![Sales Data Analysis dashboard](Sales_Analysis_Dasboard.png)
 
 ## Business questions
 - Which products and channels generate the most profit?
@@ -12,7 +12,7 @@ An interactive Power BI report analysing a year of sales across product categori
 
 ## Dataset
 - Sales transactions with product category, channel, promotion, zone, date, units, revenue and profit
-- Source: `<add dataset source / link here>`
+- Source: practice sales dataset (not included in this repository)
 
 ## Dashboard features
 | Element | Purpose |
@@ -47,6 +47,6 @@ An interactive Power BI report analysing a year of sales across product categori
 - Investigate the December revenue drop
 
 ## Files
-- `<your .pbix file name>` — Power BI report
-- `<your dataset file name>` — source data
-- `Sales_Data_Analysis_dashboard.png` — dashboard screenshot
+- `Sales_Analysis_Dasboard.png` — dashboard screenshot
+
+The Power BI file and dataset aren't included in this repository for data-privacy reasons. They're available on request.
