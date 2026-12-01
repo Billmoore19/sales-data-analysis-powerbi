@@ -40,12 +40,6 @@ An interactive Power BI report analysing a year of sales across product categori
 - DAX measures
 - Report design: KPI cards, slicers, data labels, sorted bar charts
 
-## Next steps
-- Add a Profit Margin % KPI card
-- Compare promotions by profit per day, since campaigns run for different lengths
-- Compare zones by profit per store or per state, for a like-for-like view of the FCT
-- Investigate the December revenue drop
-
 ## Files
 - `Sales_Analysis_Dasboard.png` — dashboard screenshot
 
